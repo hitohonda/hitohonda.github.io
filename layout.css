@@ -1,0 +1,98 @@
+/* 4ページ共通の構成。各ページ固有のCSSより後に読み込みます。 */
+:root { --content-width: 1120px; --body-size: 15px; }
+body { font-size: var(--body-size); padding-bottom: 84px; }
+.wrap, .wrap.narrow, .header-inner, .footer-inner { max-width: var(--content-width); padding-inline: 32px; }
+.page-intro, .achievements .page-intro { padding: 52px 0 32px; }
+.page-intro h1, .achievements .page-intro h1 { font: 40px/1.5 var(--serif); margin: 12px 0 0; }
+.overview { max-width: none; margin-bottom: 36px; }
+.section, .research-row { border-top: 1px solid var(--line); padding: 32px 0 40px; }
+.research-row { display: block; }
+.topic-number { display: block; font: 13px/1.6 Georgia, serif; margin-bottom: 10px; }
+main h2 { font-family: var(--serif); font-size: 25px; font-weight: 500; margin: 0 0 22px; }
+main h3 { font-size: 18px; }
+.research-page .research-row p, .research-page .research-publications,
+.research-page .research-publications .publication-list,
+.news-list p, .book p, .sidebar p, .sidebar address, .affiliation { font-size: var(--body-size); }
+.category-nav, .achievements .category-nav { display:flex; flex-wrap:wrap; gap:12px 24px; margin:0 0 32px; font-size:14px; }
+.publication-list > br { display: none; }
+.publication-list > li { line-height: 1.9; }
+.publication-list > li + li { margin-top: 18px; }
+/* ホームの紹介画像を保ち、下部の各項目も同じ本文幅にします。 */
+.hero.hero-wordcloud { padding-top: 40px; padding-bottom: 40px; }
+.hero #name { font-family:var(--serif); font-size:48px; font-weight:500; letter-spacing:.13em; margin:22px 0; }
+.hero #name span { display:block; font:22px/1.5 Georgia,serif; letter-spacing:.04em; margin-top:6px; color:var(--muted); }
+.home-layout { display:grid; grid-template-columns:minmax(0,1fr) 250px; gap:80px; padding-bottom:0; }
+.home-layout::before { display:block; }
+.home-layout > div > .section:first-child { border-top:0; }
+.home-layout > .sidebar { border-top:0; padding:32px 0 40px; display:block; min-width:0; }
+.sidebar #contact { background:var(--panel); padding:24px 20px; margin:0; }
+.sidebar h2 { font-size:25px; margin:0 0 22px; }
+.footer-inner { padding-block:25px; }
+/* 同じ位置・表示条件の固定ボタン */
+body .floating-page-top { position:fixed; right:max(16px, env(safe-area-inset-right)); bottom:max(16px, env(safe-area-inset-bottom)); z-index:100; display:flex; flex-direction:column; align-items:center; padding:8px 14px; border:1px solid var(--line); border-radius:6px; background:var(--accent); color:#fff; font-size:12px; line-height:1.5; text-decoration:none; box-shadow:0 2px 8px #0002; }
+body .floating-page-top span { font-size:22px; line-height:1; }
+body .floating-page-top:hover { background:#1c4380; }
+body .floating-page-top[hidden] { display:none; }
+@media(max-width:640px) {
+ .wrap, .wrap.narrow, .header-inner, .footer-inner { padding-inline:22px; }
+ .page-intro, .achievements .page-intro { padding:36px 0 24px; }
+ .page-intro h1, .achievements .page-intro h1 { font-size:32px; }
+ main h2, .research-row h2, .sidebar h2 { font-size:22px; }
+ .hero #name { font-size:39px; }
+ .section, .research-row { padding:26px 0 32px; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print { body .floating-page-top { display:none; } }
+
+/* その他の業績：個々の業績は共通の間隔、区分見出しの前だけ余白を追加。 */
+#others .publication-list + h3 { margin-top: 32px; }
+
+/* 連絡先は右側のボックス。狭い画面では本文の下に配置します。 */
+@media (max-width:900px) {
+  .home-layout { gap:35px; grid-template-columns:minmax(0,1fr) 250px; }
+}
+@media (max-width:760px) {
+  .home-layout { grid-template-columns:1fr; gap:0; }
+}
+
+/* 連絡先の所属1行がボックス内に収まる文字サイズ。 */
+.sidebar #contact p:not(.eyebrow),
+.sidebar #contact address {
+  font-size: 12px;
+}
+.sidebar #contact h2 { font-size: 19px; }
+
+/* 全ページ共通：左に氏名・所属、右に著作権表記。 */
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding-block: 32px;
+}
+.footer-profile { min-width: 0; font-size: 12px; line-height: 1.8; }
+.footer-inner .footer-name {
+  margin-bottom: 8px;
+  color: var(--ink);
+  font: 22px/1.4 Georgia, serif;
+}
+.footer-copyright { flex-shrink: 0; font-size: 11px; text-align: right; }
+@media (max-width: 640px) {
+  .footer-inner { flex-direction: column; align-items: stretch; gap: 20px; }
+  .footer-profile { overflow-wrap: anywhere; }
+  .footer-copyright { align-self: flex-end; }
+}
+
+/* 全ページの書体：ヒラギノ丸ゴを優先し、未搭載環境ではゴシック体に。 */
+:root {
+  --rounded-font: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "ヒラギノ丸ゴ ProN", "Yu Gothic", "Meiryo", sans-serif;
+  --serif: var(--rounded-font);
+}
+body,
+.brand, .brand span,
+.hero #name, .hero #name span,
+.hero.hero-wordcloud .hero-copy > .eyebrow,
+.topic-number, .publication-year h3,
+.footer-inner .footer-name {
+  font-family: var(--rounded-font);
+}

@@ -1,0 +1,36 @@
+/* スクロール中も右下に表示する、ページ先頭へのリンク */
+.research-page .floating-page-top {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid #d4deed;
+  border-radius: 6px;
+  background: #285baa;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 2px 8px #0002;
+}
+.research-page .floating-page-top span { font-size: 22px; line-height: 1; }
+.research-page .floating-page-top:hover { background: #1c4380; }
+.research-page .floating-page-top:focus-visible { outline: 3px solid #7894b9; outline-offset: 3px; }
+.research-page { padding-bottom: 84px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .research-page .floating-page-top { display: none; } }
+
+/* hidden属性がある間は固定ボタンを表示しません。 */
+.research-page .floating-page-top[hidden] { display: none; }
+
+/* 冒頭の紹介文と各研究テーマ・成果一覧の文字サイズを統一 */
+.research-page .overview,
+.research-page .research-row p,
+.research-page .research-publications,
+.research-page .research-publications .publication-list {
+  font-size: 15px;
+}

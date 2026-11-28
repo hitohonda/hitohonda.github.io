@@ -1,0 +1,38 @@
+/* English page uses the same layout and palette as the Japanese home. */
+.english-page .hero #name { font-size: 36px; letter-spacing: .01em; }
+.english-timeline { margin: 0; }
+.english-timeline > div { display: grid; grid-template-columns: 110px minmax(0,1fr); gap: 20px; margin: 0 0 20px; }
+.english-timeline dt { color: var(--muted); }
+.english-timeline dd { margin: 0; }
+.english-page .publication-list { margin-bottom: 28px; }
+.english-page .publication-list > li + li { margin-top: 8px; }
+.english-page .publication-list a { overflow-wrap: anywhere; }
+.english-page .section > h3 { margin-top: 28px; }
+@media(max-width:640px) {
+ .english-page .hero #name { font-size: 30px; }
+ .english-timeline > div { grid-template-columns:1fr; gap:4px; }
+}
+
+/* 所属表記に十分な幅を確保し、ワードクラウドを少し小さく表示。 */
+.english-page .hero.hero-wordcloud {
+  grid-template-columns: minmax(540px, 1.25fr) minmax(0, 1fr);
+}
+@media (max-width: 960px) {
+  .english-page .hero.hero-wordcloud { grid-template-columns: 1fr; }
+  .english-page .hero-wordcloud-image { width: 75%; max-width: 470px; margin-inline: auto; }
+}
+
+/* 目次の背景を各項目に限定し、折り返し後の大きな空欄をなくします。 */
+.english-page nav.papers-nav[aria-label="Page contents"] {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.english-page nav.papers-nav[aria-label="Page contents"] a {
+  background: var(--panel);
+}
+.english-page nav.papers-nav[aria-label="Page contents"] a:hover,
+.english-page nav.papers-nav[aria-label="Page contents"] a:focus-visible {
+  background: var(--accent);
+  color: #fff;
+}

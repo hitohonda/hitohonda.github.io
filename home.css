@@ -1,0 +1,89 @@
+/* 紹介文とワードクラウドを、枠のない一つの領域に配置します。 */
+.hero.hero-wordcloud {
+  grid-template-columns: minmax(300px, 0.85fr) minmax(0, 1.35fr);
+  gap: 24px;
+}
+.hero-wordcloud-image { min-width: 0; }
+.hero-wordcloud-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+}
+@media (max-width: 760px) {
+  .hero.hero-wordcloud { grid-template-columns: 1fr; gap: 20px; }
+  .hero-wordcloud-image { width: 100%; }
+}
+
+/* 紹介エリアの英文見出しを、大きめの丸みのある書体にします。 */
+.hero.hero-wordcloud .hero-copy > .eyebrow {
+  font-family: "Hiragino Maru Gothic ProN", "Arial Rounded MT Bold", "Yu Gothic", sans-serif;
+  font-style: italic;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+/* 左右のカラムの線を外し、コンテンツ幅いっぱいの線に統一します。 */
+.home-layout { position: relative; }
+.home-layout::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 32px;
+  right: 32px;
+  border-top: 1px solid var(--line);
+}
+.home-layout > div > .section:first-child,
+.home-layout > .sidebar {
+  border-top: 0;
+}
+@media (max-width: 640px) {
+  .home-layout::before { left: 22px; right: 22px; }
+  .hero.hero-wordcloud .hero-copy > .eyebrow { font-size: 21px; }
+}
+
+/* メールアドレスはリンクにせず、通常の文字で表示します。 */
+.sidebar .email-text { margin-top: 12px; overflow-wrap: anywhere; }
+
+/* お知らせ本文の折り返し位置を、ラベルの右側にそろえます。 */
+.news-list li > p {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
+}
+/* 全角12文字分と左右9pxの余白を確保します。 */
+.news-list li > p > .tag {
+  width: calc(12em + 18px);
+  margin-right: 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.news-list .news-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* 実際の書影を、切り抜かず元の縦横比で表示します。 */
+.book .book-cover-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  align-self: start;
+}
+
+/* 書籍が増えた場合は、この一覧の中でスクロールします。 */
+#books .books-scroll {
+  max-height: 480px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding-right: 12px;
+}
+#books .books-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+@media print {
+  #books .books-scroll { max-height: none; overflow: visible; }
+}
+
+/* 書影のリンクは画像の高さに合わせます。 */
+.book .book-cover-link { display: block; align-self: start; }

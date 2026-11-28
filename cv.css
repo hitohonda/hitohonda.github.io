@@ -1,0 +1,71 @@
+/* CV専用。項目内の改行を保ち、項目間の余白はCSSで調整します。 */
+.cv-page .publication-list { list-style: none; padding-left: 0; overflow-wrap: anywhere; }
+.cv-page .publication-list > li { padding-left: 0; margin-bottom: 0; }
+.cv-page h3[id], .cv-page h4[id] { scroll-margin-top: 24px; }
+
+/* 指定した学会活動の4区分と担当講義は点付きリストにします。 */
+.cv-page .publication-list.cv-bulleted {
+  list-style-type: disc;
+  padding-left: 1.5em;
+}
+
+/* 項目間の余白。小さくすると間隔が詰まります。 */
+.cv-page .publication-list > br {
+  display: none;
+}
+.cv-page .publication-list > li ~ li {
+  margin-top: 18px;
+}
+/* リスト末尾と次の見出し・ボタンの間には余白を残します。 */
+.cv-page .publication-list {
+  margin-bottom: 24px;
+}
+/* スクロール中も右下に表示する、ページ先頭へのリンク */
+.cv-page .floating-page-top {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid #d4deed;
+  border-radius: 6px;
+  background: #285baa;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 2px 8px #0002;
+}
+.cv-page .floating-page-top span { font-size: 22px; line-height: 1; }
+.cv-page .floating-page-top:hover { background: #1c4380; }
+.cv-page .floating-page-top:focus-visible { outline: 3px solid #7894b9; outline-offset: 3px; }
+.cv-page { padding-bottom: 84px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .cv-page .floating-page-top { display: none; } }
+
+/* hidden属性がある間は固定ボタンを表示しません。 */
+.cv-page .floating-page-top[hidden] { display: none; }
+
+/* 学期ごとの開閉式リスト */
+.cv-page .teaching-term { margin: 12px 0; scroll-margin-top: 24px; }
+.cv-page .teaching-term > summary {
+  cursor: pointer;
+  padding: 12px 14px;
+  background: #edf3fb;
+  color: var(--ink);
+  font-weight: 600;
+}
+.cv-page .teaching-term > summary:hover { background: #e0eafa; }
+.cv-page .teaching-term > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.cv-page .teaching-term > .publication-list { margin-top: 18px; }
+
+/* 学会活動の4区分は、業績一覧と同じ詰まった項目間隔にします。 */
+.cv-page #service-1 + .publication-list > li ~ li,
+.cv-page #service-3 + .publication-list > li ~ li,
+.cv-page #service-4 + .publication-list > li ~ li,
+.cv-page #service-5 + .publication-list > li ~ li {
+  margin-top: 0;
+}

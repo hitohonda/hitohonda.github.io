@@ -1,0 +1,113 @@
+/* 配色と幅はここで一括変更できます。外部フォント・ライブラリは不要です。 */
+:root{--paper:#ffffff;--ink:#18345b;--text:#303b4b;--muted:#64748b;--accent:#285baa;--line:#d4deed;--panel:#edf3fb;--width:1120px;--serif:"Yu Mincho","Hiragino Mincho ProN",Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--paper);color:var(--text);font:15px/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}a{color:var(--accent);text-decoration:none;text-underline-offset:5px}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}p{margin:0 0 1em}h1,h2,h3{color:var(--ink);line-height:1.5}h2{font-family:var(--serif);font-size:25px;font-weight:500;margin:0 0 22px}h3{font-size:18px;margin:0 0 12px}figure{margin:0}img{max-width:100%;display:block}.wrap{max-width:var(--width);margin:auto;padding-inline:32px}.narrow{max-width:1000px}.eyebrow{display:block;font-size:10px;font-weight:600;letter-spacing:.18em;color:var(--accent);line-height:1.6}.muted{color:var(--muted);font-size:13px}.skip-link{position:absolute;top:-80px;left:16px;padding:10px;background:white;z-index:10}.skip-link:focus{top:8px}
+.site-header{border-top:4px solid var(--ink);border-bottom:1px solid var(--line);background:var(--paper)}.header-inner{max-width:var(--width);margin:auto;padding:25px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:24px/1.2 Georgia,serif;color:var(--ink);white-space:nowrap}.brand span{display:block;font:12px/1.5 sans-serif;letter-spacing:.24em;margin-top:8px}.header-inner nav{display:flex;align-items:center;gap:27px;font-size:13px}.header-inner nav a{padding:8px 0}.header-inner nav [aria-current]{border-bottom:2px solid var(--accent)}.english{border-left:1px solid var(--line);padding-left:22px!important;font-size:12px}
+.hero{display:grid;grid-template-columns:1fr 250px;gap:80px;align-items:center;padding-top:65px;padding-bottom:64px}.hero h1{font-family:var(--serif);font-weight:500;font-size:48px;letter-spacing:.13em;margin:22px 0}.hero h1 span{display:block;font:22px/1.5 Georgia,serif;letter-spacing:.04em;margin-top:6px;color:var(--muted)}.affiliation{font-size:14px}.intro-text{margin:22px 0;color:var(--muted);font-size:14px}.text-link{display:inline-flex;gap:38px;border-bottom:1px solid var(--accent);padding:5px 0;font-size:13px}.portrait-frame{aspect-ratio:4/5;background:#e0eafa;display:flex;align-items:center;justify-content:center;position:relative;outline:1px solid #ffffff;outline-offset:-13px}.portrait-monogram{font:italic 82px Georgia,serif;color:#55739b}.photo-label{position:absolute;bottom:25px;font-size:9px;letter-spacing:.2em;color:#45658f}.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}figcaption{font-size:10px;margin-top:10px;color:var(--muted)}
+.home-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:80px;padding-bottom:75px}.section{border-top:1px solid var(--line);padding:30px 0 38px}.section-heading .eyebrow{margin-bottom:9px}.news-list{padding:0;margin:0;list-style:none}.news-list li{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.news-list p{margin:0;font-size:13px}.date{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}.tag{display:inline-block;font-size:10px;background:var(--panel);padding:1px 9px;margin-right:10px;color:var(--accent)}.book{display:grid;grid-template-columns:110px 1fr;gap:28px;padding:18px 0 32px}.book p{font-size:13px}.book-cover{height:154px;background:#285baa;color:#ffffff;padding:13px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:4px 5px 0 #dce5f2;border-left:4px solid #18345b}.book-cover small{font-size:7px;letter-spacing:.16em}.book-cover strong{font:25px/1.4 var(--serif);letter-spacing:.12em}.book-cover span{font-size:7px;letter-spacing:.14em}.book-cover.alternate{background:#d8e5f5;color:#304c73;border-color:#9eb7d9}.sidebar{border-top:1px solid var(--line);padding-top:30px}.sidebar section{margin-bottom:42px}.sidebar h2{font-size:19px;margin:12px 0 16px}.sidebar a{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}.sidebar p,.sidebar address{font-size:12px;font-style:normal}.sidebar .email{overflow-wrap:anywhere;font-size:11px}.sidebar #contact{background:var(--panel);padding:24px 20px}.sidebar #contact .eyebrow{font-size:10px}
+.page-intro{padding:60px 0 35px}.page-intro h1{font:40px/1.5 var(--serif);margin:12px 0}.page-lead{font:23px/1.7 var(--serif);color:var(--ink)}.overview{max-width:700px;margin-bottom:48px}.detail-layout{display:grid;grid-template-columns:210px 1fr;gap:65px;padding-bottom:60px}.toc{align-self:start;position:sticky;top:35px}.toc a{display:block;font-size:13px;padding:8px 0}.timeline{margin:0}.timeline div{display:grid;grid-template-columns:145px 1fr;gap:24px;margin:20px 0}.timeline dt{color:var(--muted);font-size:12px}.timeline dd{margin:0}.research-row{display:grid;grid-template-columns:70px 1fr;gap:20px;border-top:1px solid var(--line);padding:35px 0 50px}.topic-number{font:32px/1.5 Georgia,serif;color:#7894b9}.research-row p{font-size:14px}.research-row details,.research-row .research-publications{margin-top:24px;padding:14px 18px;background:var(--panel);font-size:13px}.research-row summary{cursor:pointer;color:var(--accent)}.research-row details p{margin:15px 0 0}.category-nav{display:flex;flex-wrap:wrap;gap:12px 25px;margin:30px 0 45px;font-size:13px}.category-nav a{border-bottom:1px solid var(--accent)}.publication-year{display:grid;grid-template-columns:100px 1fr;gap:20px}.publication-year h3{font:24px Georgia,serif;color:var(--muted)}.publication-list{margin:0;padding-left:24px}.publication-list li{padding:0 0 0px 10px;line-height:1.65}.publication-list p{margin:2px 0;font-size:13px}.publication-list li:last-child{padding-bottom:0}.publication-list strong{font-size:15px;font-weight:500}footer{border-top:1px solid var(--line);margin-top:35px}.footer-inner{max-width:var(--width);margin:auto;padding:25px 32px;display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}.footer-inner p{margin:0}
+@media(max-width:900px){.header-inner{align-items:flex-start;flex-direction:column;gap:16px}.header-inner nav{gap:23px}.hero{gap:35px;grid-template-columns:1fr 200px}.home-layout{gap:35px;grid-template-columns:minmax(0,1fr) 220px}.detail-layout{gap:30px;grid-template-columns:180px 1fr}}
+@media(max-width:640px){.wrap{padding-inline:22px}.header-inner{padding:20px 22px}.header-inner nav{gap:8px 20px;flex-wrap:wrap;font-size:12px}.english{padding-left:14px!important}.hero{padding-top:38px;padding-bottom:40px;grid-template-columns:1fr;gap:28px}.hero h1{font-size:39px}.hero h1 span{font-size:20px}.hero .eyebrow{font-size:9px}.portrait{width:160px}.home-layout{grid-template-columns:1fr;gap:10px}.sidebar{display:grid;grid-template-columns:1fr;gap:0}.sidebar #contact{padding:24px}.news-list li{grid-template-columns:1fr;gap:4px}.book{grid-template-columns:85px 1fr;gap:20px}.book-cover{height:125px;padding:10px}.book h3{font-size:16px}.book-cover strong{font-size:21px}.page-intro{padding-top:38px}.page-intro h1{font-size:32px}.detail-layout{grid-template-columns:1fr;gap:24px}.toc{position:static;display:flex;flex-wrap:wrap;gap:8px 20px}.toc p{width:100%;margin:0}.timeline div{grid-template-columns:1fr;gap:4px}.research-row{grid-template-columns:35px 1fr;gap:15px}.research-row h2{font-size:22px}.topic-number{font-size:25px}.publication-year{grid-template-columns:1fr;gap:8px}.footer-inner{padding-inline:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;color:black}.site-header nav,.toc,.skip-link,footer a{display:none}.hero,.home-layout,.detail-layout{gap:25px}.wrap{max-width:none}.sidebar{break-inside:avoid}a{color:inherit}.section,.book,.research-row{break-inside:avoid}}
+
+/* 研究業績：削除したリード文の分の余白を詰める */
+.achievements .page-intro{padding-bottom:0}
+.achievements .page-intro h1{margin-bottom:0}
+.achievements .category-nav{margin-top:14px;margin-bottom:30px}
+
+/* 学術論文の区分：小見出しの下に一覧を縦に配置 */
+.publication-group{margin-top:28px}
+.publication-group + .publication-group{margin-top:20px;padding-top:24px;border-top:1px solid var(--line)}
+.publication-group > h3{margin:0 0 18px;font-size:18px;font-weight:600;line-height:1.6;color:var(--ink)}
+.publication-group .publication-list{padding-left:1.5em}
+.publication-group .publication-list li{padding-left:6px}
+
+/* トップに戻る */
+a[href="#top"] {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+
+  padding: 8px 20px;          /* ボタン内の余白 */
+  background: #ffffff;       /* 背景色 */
+  border: 1px solid #d4deed;  /* 枠線 */
+  border-radius: 999px;       /* 丸み */
+
+  color: #285baa;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+/* マウスを重ねたとき */
+a[href="#top"]:hover {
+  background: #edf3fb;
+}
+
+
+/* 学術論文の横並び目次 */
+.papers-nav {
+  display: flex;
+  width: fit-content;     /* 項目の合計幅に合わせる */
+  max-width: 100%;        /* 狭い画面では親要素の幅に収める */
+  flex-wrap: wrap;         /* 狭い画面では折り返す */
+  gap: 10px;              /* ボタン同士の間隔 */
+
+  margin: 16px 0 28px;     /* 目次の上下の余白 */
+  padding: 14px;          /* 枠内の余白 */
+
+  background: #edf3fb;
+  border: 1px solid #d4deed;
+  border-radius: 0;
+}
+
+/* 目次の各ボタン */
+.papers-nav a {
+  display: inline-block;
+  padding: 8px 16px;
+
+  background: #ffffff;
+  border: 1px solid #d4deed;
+  border-radius: 0;    /* 丸みのある形 */
+
+  color: #285baa;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+/* マウスを重ねたとき・キーボードで選択したとき */
+.papers-nav a:hover,
+.papers-nav a:focus-visible {
+  background: #285baa;
+  border-color: #285baa;
+  color: #ffffff;
+}
+
+nav.papers-nav {
+  width: fit-content;
+  max-width: 100%;
+}
+
+.back-to-top {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+
+  padding: 8px 20px;
+  background: #ffffff;
+  border: 1px solid #d4deed;
+  border-radius: 999px;
+
+  color: #285baa;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.back-to-top:hover,
+.back-to-top:focus-visible {
+  background: #edf3fb;
+}

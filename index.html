@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="本田秀仁のウェブサイト。自己紹介、研究内容、研究業績、連絡先。">
+  <title>ホーム | 本田秀仁</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="layout.css">
+  <style>
+    /* お知らせの表示高さ。項目が増えると枠内でスクロールできます。 */
+    #news .news-scroll {
+      max-height: 240px;
+      overflow-y: auto;
+      scrollbar-gutter: stable;
+      padding-right: 12px;
+    }
+    #news .news-scroll:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+    @media print {
+      #news .news-scroll { max-height: none; overflow: visible; }
+    }
+  </style>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Hidehito Honda<span>Otemon Gakuin University</span></a>
+    <nav aria-label="メインナビゲーション">
+      <a href="index.html" aria-current="page">ホーム</a>
+      <a href="cv.html">自己紹介</a>
+      <a href="research.html">研究内容</a>
+      <a href="achievement.html">研究業績</a>
+      <a class="english" href="english.html" lang="en">English ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero-wordcloud wrap" aria-labelledby="name">
+  <div class="hero-copy"><p class="eyebrow">COGNITIVE SCIENCE<br>DECISION SCIENCE</p>
+    <h1 id="name">本田 秀仁<span lang="en">Hidehito Honda</span></h1>
+    <p class="affiliation">追手門学院大学 心理学部 心理学科<br>人工知能・認知科学専攻</p>
+  </div>
+  <div class="hero-wordcloud-image">
+    <img src="images/wordcloud_rounded_bold_transparent.png" width="3200" height="1800"
+         alt="研究キーワード：rationality、heuristic、wisdom of crowds、framing effect、verbal probabilitiesなど">
+  </div>
+</section>
+<div class="wrap home-layout"><div>
+<section class="section" id="news"><div class="section-heading"><h2>お知らせ</h2></div>
+  <ul class="news-list news-scroll" tabindex="0" aria-label="お知らせ一覧（縦にスクロールできます）">
+    <li><span class="date">2026.12</span><p><span class="tag">その他</span><span class="news-text">本ページを大幅に更新しました。</span></p></li>
+    <li><span class="date">2026.11</span><p><span class="tag">国際会議発表</span><span class="news-text">本田がSJDM (Society for Judgment and Decision Making)の年次大会でポスター発表を行いました。</span></p></li>
+    <li><span class="date">2026.11</span><p><span class="tag">査読付学術論文</span><span class="news-text">ASD者における言語的確率情報の理解、また意思決定に関する東京大学植田一博教授、長崎大学熊崎博一教授との共同研究がPsychonomic Bulletin & Reviewに掲載されました。</span></p></li>
+  </ul>
+</section>
+<section class="section" id="books"><div class="section-heading"><h2>書籍紹介</h2></div>
+  <div class="books-scroll" tabindex="0" role="region" aria-label="書籍紹介一覧（縦にスクロールできます）">
+<article class="book"><a class="book-cover-link" href="https://www.yuhikaku.co.jp/book/b10190331.html" target="_blank" rel="noopener noreferrer" title="Amazonの商品ページを開く（新しいタブ）"><img class="book-cover-image" src="images/book-cognitive-science.jpg" alt="『認知科学をはじめる：「人間らしさ」の読み解き方』の書影" loading="lazy"></a><div><h3>認知科学をはじめる：「人間らしさの読み解き方」</h3><p class="muted">本田秀仁・林勇吾・宮崎美智子 著 ／ 有斐閣 ／ 2025年</p><p>認知科学初学者のための教科書です。人間の認知を中心として、幅広いトピックを扱っています。</p></div></article>
+  <article class="book"><a class="book-cover-link" href="https://www.kyoritsu-pub.co.jp/book/b10003302.html" target="_blank" rel="noopener noreferrer" title="Amazonの商品ページを開く（新しいタブ）"><img class="book-cover-image" src="images/book-judgment-decision.jpg" alt="『よい判断・意思決定とは何か：合理性の本質を探る』の書影" loading="lazy"></a><div><h3>よい判断・意思決定とは何か：合理性の本質を探る</h3><p class="muted">本田秀仁著 ／ 共立出版 ／ 2021年</p><p>本書籍では、人間の判断や意思決定について、一般的には非合理的と思われる現象について、その背後にある合理的な性質について概説しています。</p></div></article>
+</div>
+</section></div>
+<aside class="sidebar" aria-label="関連情報">
+<section id="contact"><h2>連絡先</h2><p>追手門学院大学 心理学部 心理学科<br>人工知能・認知科学専攻</p><address>〒567-8502<br>大阪府茨木市西安威2-1-15</address><p class="email-text">hitohonda.02-at-gmail.com<br><span>（-at-を@に変えてください）</span></p></section></aside>
+</div></main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-profile" lang="en">
+      <p class="footer-name">Hidehito Honda</p>
+      <p>Otemon Gakuin University<br>
+      Department of Artificial Intelligence and Cognitive Science</p>
+    </div>
+    <p class="footer-copyright">© Hidehito Honda</p>
+  </div>
+</footer>
+<a class="floating-page-top" href="#top" hidden>
+  <span aria-hidden="true">⌃</span>
+  このページの先頭へ
+</a>
+<script src="site.js" defer></script>
+</body></html>

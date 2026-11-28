@@ -1,0 +1,40 @@
+/* 整理版専用。共通style.cssの後に読み込みます。 */
+/* 各項目の後の<br>で間隔を設けるため、追加マージンは付けません。 */
+.achievement-page .publication-list > li {
+  margin-bottom: 0;
+}
+.achievement-page .publication-list {
+  overflow-wrap: anywhere;
+}
+
+/* スクロール中も右下に表示する、ページ先頭へのリンク */
+.achievement-page .floating-page-top {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid #d4deed;
+  border-radius: 6px;
+  background: #285baa;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 2px 8px #0002;
+}
+.achievement-page .floating-page-top span { font-size: 22px; line-height: 1; }
+.achievement-page .floating-page-top:hover { background: #1c4380; }
+.achievement-page .floating-page-top:focus-visible { outline: 3px solid #7894b9; outline-offset: 3px; }
+.achievement-page { padding-bottom: 84px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .achievement-page .floating-page-top { display: none; } }
+
+/* hidden属性がある間は固定ボタンを表示しません。 */
+.achievement-page .floating-page-top[hidden] { display: none; }
+
+/* 「報告書」などの区分見出しと同じ上余白にそろえます。 */
+.achievement-page #grant-member { margin-top: 32px; }
